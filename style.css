@@ -176,10 +176,26 @@ section:hover {
     margin-top: 0;
 }
 /* Tablet layout: two project columns */
+/* Tablet layout: keep project case studies full width */
 @media (min-width: 768px) {
     #projects {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+        grid-template-columns: 1fr;
+        #projects article img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+#projects article figure {
+    margin: 24px 0 0;
+}
+
+#projects article figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    text-align: center;
 }
 /* Desktop layout: wider content and more breathing room */
 @media (min-width: 1024px) {
