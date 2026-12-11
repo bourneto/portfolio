@@ -4,7 +4,7 @@ This repository contains my portfolio website, created to showcase me, my projec
 
 The website highlights my interests, It also includes examples of academic projects and personal work.
 
-Technologies Used
+Technologies Used:
 
 HTML5
 
