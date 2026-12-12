@@ -1,6 +1,6 @@
 Toby Bourne - Portfolio
 
-This repository contains my portfolio website, created to showcase me, my projects, and experiences. 
+This repository contains my portfolio website.
 
 The website highlights my interests, It also includes examples of academic projects and personal work.
 
